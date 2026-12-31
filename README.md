@@ -136,3 +136,7 @@ See the [LICENSE](LICENSE) file for the project's licensing terms.
 Our vision is to build a customized Linux environment that supports engineering education, practical learning, innovation, and open-source development.
 
 **RACE Linux – Learn. Build. Innovate.**
+
+## Desktop Preview
+
+![RACE Linux 27.01 Desktop](assets/screenshots/race-linux-desktop.png)
