@@ -1,140 +1,77 @@
-# RACE Linux – Software Packages
+# RACE Linux Software Packages
 
-## 1. Introduction
+## 1. Overview
 
-RACE Linux aims to provide a comprehensive software environment for engineering education, programming, research and laboratory activities.
+RACE Linux is planned to include software for general use, engineering education, programming, cybersecurity, and other academic activities.
 
-The software collection will include common applications and department-specific tools.
+Software will be organized into package lists so that the development team can review and manage applications before integrating them into the ISO.
 
-## 2. Software Selection Principles
+**Important:** These package lists are proposed manifests. Adding package names to this repository does not install the software or mean that it is already included in RACE Linux.
 
-Software included in RACE Linux should be evaluated based on:
+## 2. Package Categories
 
-- Educational usefulness
-- Compatibility with the Ubuntu base system
-- Open-source availability
-- Software licensing
-- Security and maintenance
-- Hardware requirements
-- Installation and dependency requirements
+### Base Packages
+Essential packages required for the operating system and basic system functionality.
 
-## 3. Core System Software
+File: `packages/base-packages.txt`
 
-The core software collection will support essential operating system functionality.
+### Common Packages
+Applications and utilities intended for general use by students and faculty.
 
-Categories include:
+File: `packages/common-packages.txt`
 
-- System utilities
-- Package management
-- Hardware drivers and firmware
-- Network utilities
-- Storage management
-- Security utilities
-- Backup and recovery tools
+### Department Packages
 
-## 4. Common Applications
-
-Applications shared across departments will include the following categories:
-
-### Office and Productivity
-- Office suites
-- Document editors
-- Spreadsheet applications
-- Presentation tools
-- PDF readers and editors
-
-### Internet and Communication
-- Web browsers
-- Email clients
-- Video conferencing applications
-- Messaging applications
-
-### Multimedia and Graphics
-- Image editing
-- Vector graphics
-- Audio editing
-- Video editing
-- Screen recording
-- Media playback
-
-### Educational and Research Tools
-- Scientific calculators
-- Mathematical applications
-- Reference management
-- Note-taking tools
-- Educational applications
-
-## 5. Programming and Development Software
-
-The programming environment will support multiple development technologies.
-
-Planned categories include:
-
-- C and C++ development
-- Python development
-- Java development
-- Web development
-- Database development
-- Version control
-- Code editors and IDEs
-- Debugging and compilation tools
-
-## 6. Department-Specific Software
-
-RACE Linux will provide specialized software collections for the following departments:
-
-| Department | Software focus |
+| Department/category | Package file |
 |---|---|
-| CSE | Programming, algorithms and computer science |
-| Cybersecurity | Network security, digital forensics and security research |
-| AI and Data Science | Machine learning, data analysis and scientific computing |
-| ECE | Electronics design and embedded systems |
-| EEE | Electrical engineering and simulation |
-| Civil | CAD, structural analysis and civil engineering |
-| Mechanical | CAD, modelling and engineering simulation |
-| Management | Business, productivity and data analysis |
+| CSE, including Cybersecurity and AI & Data Science | `cse-packages.txt` |
+| ECE | `ece-packages.txt` |
+| EEE | `eee-packages.txt` |
+| Civil Engineering | `civil-packages.txt` |
+| Mechanical Engineering | `mechanical-packages.txt` |
+| Management | `management-packages.txt` |
 
-The exact applications will be maintained in separate department package lists.
+## 3. Software Installation Sources
 
-## 7. Software Distribution
+Software may be obtained through:
 
-Software may be installed through:
+- Ubuntu APT repositories.
+- Official vendor repositories.
+- Flatpak, where appropriate.
+- Official application installers.
+- Python virtual environments or language-specific package managers.
 
-1. Ubuntu APT repositories.
-2. Flatpak repositories.
-3. Official software vendor installation packages.
-4. Approved additional repositories.
-5. RACE Linux package collections.
+The installation method will depend on the software and its requirements.
 
-## 8. Licensing and Redistribution
+## 4. Package Verification
 
-Every application must be reviewed before inclusion in the distribution.
+Before including software in an ISO build, the development team should verify:
 
-Software will be classified according to its licensing and redistribution requirements.
+- Package availability for the selected Ubuntu release.
+- Correct package names and installation commands.
+- Dependencies and compatibility.
+- Software licensing and redistribution permissions.
+- Security and maintenance status.
+- Hardware and system requirements.
 
-Applications requiring commercial licences or vendor authorization must not be redistributed without permission.
+Packages that are unavailable through APT must use an appropriate, documented installation method.
 
-Where necessary, users will be directed to official vendor installation sources.
+## 5. Department-Specific Software
 
-## 9. Package Maintenance
+Department package lists are intended to provide relevant academic and practical tools.
 
-The project maintainers will:
+The CSE category combines Computer Science, Cybersecurity, and AI & Data Science software into one package list.
 
-- Review package compatibility.
-- Check software dependencies.
-- Monitor security updates.
-- Remove obsolete applications.
-- Review licence changes.
-- Test applications before releases.
+## 6. Future Integration
 
-## 10. Development Status
+After package verification, selected software can be integrated into the RACE Linux build using the chosen customization process.
 
-The software collection is under planning and evaluation.
+The team will test installation, functionality, compatibility, and system performance before release.
 
-Final package selection and installation testing will be completed before the first official RACE Linux release.
+## 7. Development Status
 
----
-
-**Project:** RACE Linux  
-**Component:** Software Packages  
-**Institution:** Ramachandra College of Engineering
+- Package categories: Planned.
+- Package manifests: Under development.
+- Package verification: Pending.
+- ISO integration: Pending.
+- Software testing: Pending.
