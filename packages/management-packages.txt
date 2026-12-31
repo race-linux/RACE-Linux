@@ -1,0 +1,50 @@
+# ==================================================
+# RACE Linux - Management Packages
+# Department: Management Studies
+# Purpose: Business, Accounting, Analytics and Productivity
+# Status: Proposed additional packages
+# Installation: Ubuntu APT package manager
+# ==================================================
+
+# 1. Office and Productivity
+libreoffice
+gnumeric
+
+# 2. Accounting and Business Management
+gnucash
+ledger
+
+# 3. Project Management
+projectlibre
+
+# 4. Statistical Analysis
+r-base
+r-base-dev
+jasp
+
+# 5. Data Analysis and Visualization
+python3
+python3-pip
+python3-venv
+python3-numpy
+python3-pandas
+python3-matplotlib
+python3-scipy
+
+# 6. Database Management
+sqlite3
+postgresql-client
+
+# 7. Business Presentations and Documents
+libreoffice-impress
+libreoffice-writer
+libreoffice-calc
+
+# 8. Web and Research Utilities
+firefox
+thunderbird
+curl
+wget
+
+# 9. Documentation
+graphviz
