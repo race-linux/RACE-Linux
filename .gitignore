@@ -1,0 +1,55 @@
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# Linux system files
+.Trash-*
+.directory
+.nfs*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Build output
+/build/output/
+/build/tmp/
+/build/logs/
+
+# Ubuntu and Cubic build files
+*.iso
+*.img
+*.vdi
+*.vmdk
+*.qcow2
+*.squashfs
+
+# Package build files
+*.deb
+*.rpm
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Logs
+*.log
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
