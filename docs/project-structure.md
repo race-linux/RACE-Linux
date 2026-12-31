@@ -1,90 +1,136 @@
-# RACE Linux - Project Structure
+# RACE Linux Project Structure
 
 ## 1. Overview
 
-The RACE Linux repository organizes documentation, software package lists, build instructions, configurations, and branding resources.
+This document describes the directory and file organization of the RACE Linux repository.
 
-## 2. Root Files
+The structure separates project documentation, package lists, build instructions, configuration, branding assets, and GitHub collaboration files.
 
-| File | Purpose |
-|---|---|
-| `README.md` | Main project introduction |
-| `LICENSE` | Project licensing information |
-| `CONTRIBUTING.md` | Contribution guidelines |
-| `SECURITY.md` | Security reporting policy |
-| `CHANGELOG.md` | Project changes and updates |
-| `.gitignore` | Files excluded from Git tracking |
+## 2. Repository Structure
 
-## 3. docs/
+```text
+RACE-Linux/
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── .gitignore
+│
+├── docs/
+│   ├── architecture.md
+│   ├── base-system.md
+│   ├── desktop-environment.md
+│   ├── software-packages.md
+│   ├── department-packages.md
+│   ├── software-alternatives.md
+│   ├── system-requirements.md
+│   ├── installation-guide.md
+│   ├── user-guide.md
+│   ├── release-process.md
+│   ├── roadmap.md
+│   ├── faq.md
+│   ├── project-structure.md
+│   ├── licensing-policy.md
+│   ├── testing-plan.md
+│   ├── maintenance-guide.md
+│   ├── hardware-compatibility.md
+│   ├── development-workflow.md
+│   ├── versioning-policy.md
+│   ├── release-checklist.md
+│   ├── troubleshooting.md
+│   ├── privacy-policy.md
+│   ├── accessibility-policy.md
+│   ├── language-support.md
+│   ├── backup-recovery.md
+│   ├── known-issues.md
+│   ├── driver-support.md
+│   ├── network-configuration.md
+│   ├── command-reference.md
+│   ├── iso-verification.md
+│   └── third-party-software.md
+│
+├── packages/
+│   ├── base-packages.txt
+│   ├── common-packages.txt
+│   ├── cse-packages.txt
+│   ├── ece-packages.txt
+│   ├── eee-packages.txt
+│   ├── civil-packages.txt
+│   ├── mechanical-packages.txt
+│   └── management-packages.txt
+│
+├── build/
+│   ├── build-guide.md
+│   ├── cubic-configuration.md
+│   └── scripts/
+│       └── .gitkeep
+│
+├── config/
+│   ├── desktop/
+│   │   └── .gitkeep
+│   ├── themes/
+│   │   └── .gitkeep
+│   ├── branding/
+│   │   └── .gitkeep
+│   └── system/
+│       └── .gitkeep
+│
+├── assets/
+│   ├── logo/
+│   │   └── .gitkeep
+│   ├── wallpapers/
+│   │   └── .gitkeep
+│   ├── screenshots/
+│   │   └── .gitkeep
+│   └── icons/
+│       └── .gitkeep
+│
+└── .github/
+    ├── ISSUE_TEMPLATE/
+    │   ├── bug_report.md
+    │   └── feature_request.md
+    ├── workflows/
+    │   └── README.md
+    └── PULL_REQUEST_TEMPLATE.md
+```
 
-Contains project documentation.
+## 3. Directory Descriptions
 
-- `architecture.md` - System architecture.
-- `base-system.md` - Base operating system details.
-- `desktop-environment.md` - Desktop environment planning.
-- `software-packages.md` - Software package information.
-- `department-packages.md` - Department software overview.
-- `software-alternatives.md` - Open-source alternatives.
-- `system-requirements.md` - Hardware requirements.
-- `installation-guide.md` - Installation instructions.
-- `user-guide.md` - User instructions.
-- `release-process.md` - Release procedure.
-- `roadmap.md` - Development roadmap.
-- `faq.md` - Frequently asked questions.
+### Root Directory
+Contains the main project information, licence, contribution rules, security policy, and changelog.
 
-## 4. packages/
+### docs/
+Contains architecture, installation, maintenance, testing, troubleshooting, accessibility, and other project documentation.
 
-Contains proposed software package lists.
+### packages/
+Contains proposed software package lists for the base system, common applications, and academic departments.
 
-- `base-packages.txt`
-- `common-packages.txt`
-- `cse-packages.txt`
-- `ece-packages.txt`
-- `eee-packages.txt`
-- `civil-packages.txt`
-- `mechanical-packages.txt`
-- `management-packages.txt`
+The CSE package category includes Cybersecurity and AI & Data Science.
 
-## 5. build/
+### build/
+Contains ISO build instructions, Cubic configuration documentation, and future build scripts.
 
-Contains ISO build documentation and scripts.
+### config/
+Contains planned desktop, theme, branding, and system configuration files.
 
-- `build-guide.md` - Build instructions.
-- `cubic-configuration.md` - Cubic configuration.
-- `scripts/` - Future automation scripts.
+### assets/
+Stores project logos, wallpapers, screenshots, and icons.
 
-## 6. config/
+### .github/
+Contains GitHub issue templates, pull request templates, and workflow documentation.
 
-Contains system customization configurations.
+## 4. Project Organization Principles
 
-- `desktop/` - Desktop settings.
-- `themes/` - Theme configurations.
-- `branding/` - RACE Linux branding.
-- `system/` - System-level configurations.
+- Keep files in their appropriate directories.
+- Use meaningful file and folder names.
+- Maintain documentation alongside relevant changes.
+- Avoid committing generated ISO files to the source repository.
+- Keep credentials and sensitive information out of Git.
+- Update this document whenever the repository structure changes.
 
-## 7. assets/
+## 5. Current Status
 
-Contains visual resources.
+Status: Planned repository structure.
 
-- `logo/` - RACE Linux logos.
-- `wallpapers/` - Desktop wallpapers.
-- `screenshots/` - Operating system screenshots.
-- `icons/` - Custom icons.
-
-## 8. .github/
-
-Contains GitHub project management resources.
-
-- `ISSUE_TEMPLATE/` - Bug and feature request templates.
-- `workflows/` - GitHub Actions workflows.
-- `PULL_REQUEST_TEMPLATE.md` - Pull request template.
-
-## 9. Development Status
-
-The repository structure is being prepared for the RACE Linux development process.
-
-Some directories currently contain placeholders. Actual configuration files, scripts, and visual assets will be added as development progresses.
-
-**Project:** RACE Linux  
-**Document:** Project Structure  
-**Status:** Development
+The actual GitHub repository should be checked against this structure. Missing files and directories must be created or documented as pending.
