@@ -1,229 +1,125 @@
-# RACE Linux – Department Package Collections
+# RACE Linux Department Software Packages
 
-## 1. Introduction
+## 1. Purpose
 
-RACE Linux is designed to support the academic and practical requirements of different departments at Ramachandra College of Engineering.
+This document describes the proposed software categories for different academic departments in RACE Linux.
 
-The department package collections will provide specialized applications, development environments and engineering tools.
+The objective is to provide students and faculty with relevant educational, development, engineering, and productivity applications.
 
-## 2. Package Collection Structure
+## 2. Department Categories
 
-Each department will have a separate software collection.
+RACE Linux will organize department-specific software into the following categories:
 
-The proposed collections are:
+1. Computer Science and Engineering (CSE)
+2. Electronics and Communication Engineering (ECE)
+3. Electrical and Electronics Engineering (EEE)
+4. Civil Engineering
+5. Mechanical Engineering
+6. Management
 
-- CSE
+## 3. CSE Software Category
+
+The CSE category combines:
+
+- Computer Science and Engineering
 - Cybersecurity
-- AI and Data Science
-- ECE
-- EEE
-- Civil Engineering
-- Mechanical Engineering
-- Management Studies
+- Artificial Intelligence and Data Science
 
-## 3. Computer Science and Engineering (CSE)
+Proposed software areas:
 
-### Software Categories
+- Programming and development tools
+- Compilers and debugging tools
+- Database management systems
+- Networking utilities
+- Cybersecurity and digital forensics tools
+- Artificial intelligence and machine learning tools
+- Data analysis and visualization tools
 
-- Programming languages
-- Code editors and IDEs
-- Algorithms and development tools
-- Database management
-- Web development
-- Software engineering
-- Version control
-- Computer networks
+Package file: `packages/cse-packages.txt`
 
-### Planned Applications
+## 4. ECE Software Category
 
-- GCC
-- G++
-- Python
-- OpenJDK
-- Visual Studio Code or VSCodium
-- Git
-- CMake
-- GDB
-- Valgrind
-- SQLite
-- MariaDB client
-- Node.js
-
-## 4. Cybersecurity
-
-### Software Categories
-
-- Network security
-- Digital forensics
-- System security
-- Security auditing
-- Vulnerability assessment
-- Incident response
-- Malware analysis in controlled environments
-
-### Planned Applications
-
-- Wireshark
-- Nmap
-- Burp Suite Community Edition
-- OWASP ZAP
-- Metasploit Framework
-- Autopsy
-- Volatility
-- Ghidra
-- Suricata
-- Zeek
-
-Specialized security tools will be intended for authorized educational laboratories and controlled environments.
-
-## 5. Artificial Intelligence and Data Science
-
-### Software Categories
-
-- Machine learning
-- Deep learning
-- Data analysis
-- Scientific computing
-- Data visualization
-- Python development
-
-### Planned Applications
-
-- Python
-- JupyterLab
-- NumPy
-- Pandas
-- SciPy
-- Matplotlib
-- Scikit-learn
-- R
-- GNU Octave
-- Julia
-
-GPU computing frameworks may be provided through compatible vendor installation methods.
-
-## 6. Electronics and Communication Engineering (ECE)
-
-### Software Categories
+Proposed software areas:
 
 - Electronic circuit design
-- Digital electronics
-- Embedded systems
-- Microcontroller programming
-- Signal processing
 - PCB design
+- Circuit simulation
+- Embedded systems development
+- Microcontroller programming
+- Digital design and simulation
+- Signal processing
 
-### Planned Applications
+Package file: `packages/ece-packages.txt`
 
-- KiCad
-- QElectroTech
-- GNU Radio
-- Arduino IDE
-- PlatformIO
-- LTspice, subject to compatibility and licensing
-- GNU Octave
+## 5. EEE Software Category
 
-## 7. Electrical and Electronics Engineering (EEE)
-
-### Software Categories
+Proposed software areas:
 
 - Electrical circuit simulation
-- Power systems
+- Electrical system design
 - Control systems
-- Electrical design
+- Power system analysis
 - Numerical computation
+- Electrical engineering programming tools
 
-### Planned Applications
+Package file: `packages/eee-packages.txt`
 
-- QElectroTech
-- GNU Octave
-- Scilab
-- Xcos
-- OpenModelica
-- KiCad
+## 6. Civil Engineering Software Category
 
-## 8. Civil Engineering
+Proposed software areas:
 
-### Software Categories
-
-- Computer-aided design
-- Structural modelling
-- Construction planning
-- Surveying
-- Geographic information systems
-
-### Planned Applications
-
-- FreeCAD
-- LibreCAD
-- QGIS
-- Blender
-- OpenSCAD
-
-Commercial engineering applications will require separate licence verification.
-
-## 9. Mechanical Engineering
-
-### Software Categories
-
-- Mechanical design
+- CAD drafting
 - 3D modelling
-- Computer-aided manufacturing
+- Geographic information systems
+- Structural analysis
+- Numerical simulation
+- Engineering design
+
+Package file: `packages/civil-packages.txt`
+
+## 7. Mechanical Engineering Software Category
+
+Proposed software areas:
+
+- Mechanical CAD
+- 3D modelling
 - Engineering simulation
-- Technical drawing
+- Computational fluid dynamics
+- Numerical computation
+- Engineering design tools
 
-### Planned Applications
+Package file: `packages/mechanical-packages.txt`
 
-- FreeCAD
-- Blender
-- OpenSCAD
-- LibreCAD
-- OpenFOAM
+## 8. Management Software Category
 
-## 10. Management Studies
-
-### Software Categories
+Proposed software areas:
 
 - Office productivity
-- Business data analysis
-- Accounting and finance
+- Spreadsheet analysis
+- Accounting tools
 - Project management
-- Presentation and communication
+- Statistical analysis
+- Business data analysis
 
-### Planned Applications
+Package file: `packages/management-packages.txt`
 
-- LibreOffice
-- Gnumeric
-- R
-- Python
-- ProjectLibre
-- JASP
+## 9. Package Selection
 
-Commercial accounting applications require appropriate licensing.
+All proposed applications must be reviewed for:
 
-## 11. Package Installation Strategy
+- Ubuntu compatibility
+- Package availability
+- Hardware requirements
+- Software licensing
+- Security and maintenance
+- Installation method
 
-Department software will be organized into separate package collections.
+## 10. Important Notes
 
-The installation process should allow the college to select the required department applications without unnecessarily installing every specialized application on every computer.
+The listed software areas represent proposed requirements.
 
-## 12. Testing and Maintenance
+Not every application will necessarily be included in the final ISO. Final selections will depend on compatibility, licensing, storage requirements, and college requirements.
 
-Each department package collection must undergo:
+## 11. Status
 
-- Installation testing
-- Dependency verification
-- Hardware compatibility checks
-- Application functionality testing
-- Licence verification
-- Security review
-
-## 13. Development Status
-
-The applications listed above are proposed selections. Their inclusion in the final RACE Linux release depends on compatibility, availability, licensing and institutional requirements.
-
----
-
-**Project:** RACE Linux  
-**Component:** Department Package Collections  
-**Institution:** Ramachandra College of Engineering
+Status: Proposed department software organization.
