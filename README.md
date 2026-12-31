@@ -2,9 +2,23 @@
 
 ### A Customized Linux Distribution for Engineering Education
 
-RACE Linux is a proposed Ubuntu-based Linux distribution designed for the students and faculty of Ramachandra College of Engineering.
+RACE Linux is an Ubuntu-based Linux distribution developed for the students and faculty of Ramachandra College of Engineering.
 
 Our goal is to create an educational and development-focused operating system with useful software for programming, cybersecurity, engineering, artificial intelligence, data science, and management.
+
+## Current Version
+
+**RACE Linux 27.01 – BLAZING BUTTERFLY**
+
+| Component | Details |
+|---|---|
+| Distribution | RACE Linux |
+| Version | 27.01 |
+| Codename | BLAZING BUTTERFLY |
+| Base OS | Ubuntu 22.04 LTS |
+| Desktop Environment | XFCE 4.16.0 |
+| Architecture | x86_64 |
+| ISO Filename | `Race-Linux-27.01-desktop-amd64.iso` |
 
 ## Project Objectives
 
@@ -20,7 +34,7 @@ Our goal is to create an educational and development-focused operating system wi
 
 - Ubuntu LTS base system.
 - Custom RACE Linux branding.
-- Customized desktop environment.
+- Customized XFCE desktop environment.
 - Common educational and productivity applications.
 - Department-specific software packages.
 - Development and programming tools.
@@ -30,7 +44,7 @@ Our goal is to create an educational and development-focused operating system wi
 
 ## Department Software Categories
 
-RACE Linux plans to organize department-specific applications into six categories.
+RACE Linux organizes department-specific applications into six categories.
 
 | Department | Package Manifest |
 |---|---|
@@ -41,18 +55,19 @@ RACE Linux plans to organize department-specific applications into six categorie
 | Mechanical Engineering | `mechanical-packages.txt` |
 | Management | `management-packages.txt` |
 
-Common applications and essential system packages will be maintained separately.
+Common applications and essential system packages are maintained separately.
 
 ## Technology Stack
 
-| Component | Planned Technology |
+| Component | Technology |
 |---|---|
-| Base OS | Ubuntu LTS |
+| Base OS | Ubuntu 22.04 LTS |
 | Package Management | APT / DPKG |
 | ISO Customization | Cubic |
 | Bootloader | GRUB2 |
 | Init System | systemd |
-| Desktop Environment | XFCE or KDE Plasma (under evaluation) |
+| Desktop Environment | XFCE 4.16.0 |
+| Architecture | x86_64 |
 | Version Control | Git and GitHub |
 
 ## Repository Structure
@@ -74,19 +89,27 @@ RACE-Linux/
 
 See [Project Structure](docs/project-structure.md) for more information.
 
-## Development Status
+## Development and Testing Status
 
-<escape>🚧</escape> **RACE Linux is currently under development.**
+RACE Linux 27.01 has been built and successfully booted in Oracle VirtualBox.
 
-The repository contains project documentation, proposed package manifests, and build planning materials.
+The following basic functionality tests have passed:
 
-The final desktop environment, Ubuntu base version, package selection, and ISO configuration are yet to be finalized and tested.
+- RACE Linux distribution identification.
+- XFCE desktop loading.
+- Terminal operation.
+- File manager operation.
+- Applications menu.
+- Network connectivity.
+- Audio output.
+- Restart and shutdown.
+- Installation to a VirtualBox virtual disk and subsequent boot.
 
-No stable release is currently announced.
+Physical hardware compatibility testing and further software validation remain ongoing.
 
 ## Build and Customization
 
-The initial ISO customization workflow is planned using Cubic.
+The ISO customization workflow uses Cubic.
 
 Refer to:
 
