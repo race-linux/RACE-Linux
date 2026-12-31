@@ -1,76 +1,99 @@
-# RACE Linux - Frequently Asked Questions
+# RACE Linux – Frequently Asked Questions
 
 ## 1. What is RACE Linux?
 
-RACE Linux is a proposed customized Ubuntu-based Linux distribution designed for students, faculty, and college laboratories.
+RACE Linux is a planned customized Linux distribution designed for students and faculty of Ramachandra College of Engineering.
 
-## 2. Why are we developing RACE Linux?
+It aims to provide a useful environment for education, programming, engineering applications, and practical learning.
 
-The project aims to provide a common Linux platform with useful software for different academic departments.
+## 2. Which operating system is RACE Linux based on?
 
-## 3. Which operating system is RACE Linux based on?
+RACE Linux is planned to use Ubuntu LTS as its base.
 
-RACE Linux is planned to use Ubuntu LTS as its base operating system.
+The final Ubuntu release will be confirmed during development.
 
-The final Ubuntu version is yet to be confirmed.
+## 3. Which desktop environment will RACE Linux use?
 
-## 4. Which desktop environment will RACE Linux use?
+XFCE and KDE Plasma are currently under evaluation.
 
-XFCE and KDE Plasma are under consideration. The final selection has not been made.
+The final desktop environment will be selected after testing performance, usability, customization, and hardware compatibility.
 
-## 5. Which departments are supported?
+## 4. Which departments are supported?
 
-The proposed package categories include:
+The planned software categories are:
 
-- CSE (including Cybersecurity and AI & Data Science)
-- ECE
-- EEE
-- Civil
-- Mechanical
-- Management
+- Computer Science and Engineering (CSE), including Cybersecurity and AI & Data Science.
+- Electronics and Communication Engineering (ECE).
+- Electrical and Electronics Engineering (EEE).
+- Civil Engineering.
+- Mechanical Engineering.
+- Management.
 
-## 6. Are all proposed applications preinstalled?
+## 5. Are all department applications already installed?
 
-No. The repository contains proposed package lists. Applications will be selected, installed, and tested during customization.
+No. Department package lists are currently proposed manifests.
 
-## 7. How will RACE Linux be customized?
+Software must be verified and tested before being integrated into the RACE Linux ISO.
 
-Cubic is the selected tool for customizing the Ubuntu ISO.
+## 6. How will software be installed?
 
-## 8. Will RACE Linux be free?
+Depending on the application, software may be installed using:
 
-The project aims to use open-source and freely distributable software wherever possible. Individual software licences and redistribution conditions must be checked.
+- Ubuntu APT repositories.
+- Official vendor repositories.
+- Flatpak.
+- Official installers.
+- Language-specific package managers and virtual environments.
 
-## 9. How can students contribute?
+## 7. Which tool is planned for ISO customization?
 
-Students can contribute through:
+Cubic is the selected tool for the planned Ubuntu-based ISO customization process.
 
-- Bug reports.
-- Feature requests.
-- Documentation improvements.
-- Software testing.
-- Package suggestions.
+## 8. Is RACE Linux ready for public download?
 
-Contributions should follow `CONTRIBUTING.md`.
+No. The project is currently in its planning and repository preparation stage.
 
-## 10. Is RACE Linux available for download?
+A public release will be considered after development, testing, and required approvals.
 
-The project is currently under development. An official ISO will be announced after testing and required approval.
+## 9. Will RACE Linux be free and open source?
 
-## 11. Where can users report problems?
+The project intends to use open-source software wherever practical.
 
-Users can report issues through the GitHub Issues section of the RACE Linux repository.
+Each included application and component must be checked for its licence and redistribution conditions.
 
-For security-sensitive issues, follow `SECURITY.md`.
+## 10. Can students contribute?
 
-## 12. Where can users find installation instructions?
+Yes. Students and contributors can participate through the project's GitHub repository, following the contribution guidelines.
 
-Refer to `docs/installation-guide.md`.
+## 11. Will RACE Linux support different hardware?
 
-The guide will be updated after the actual ISO installation process has been tested.
+Hardware compatibility will be evaluated during development and testing.
 
----
+Supported hardware will be documented after verification.
 
-**Project:** RACE Linux  
-**Document:** Frequently Asked Questions  
-**Status:** Development
+## 12. Where can users report problems?
+
+Users can report bugs and request features through the GitHub issue templates.
+
+Security vulnerabilities should be reported privately through an approved project contact channel.
+
+## 13. Where can users find project documentation?
+
+Project documentation is maintained in the `docs/` directory of this repository.
+
+## 14. What is the current development status?
+
+RACE Linux is under development.
+
+The following activities are planned or in progress:
+
+- Repository and documentation preparation.
+- Ubuntu base-system evaluation.
+- Software package verification.
+- Desktop environment evaluation.
+- ISO customization.
+- Hardware and application testing.
+
+## 15. Where can users find updates?
+
+Project updates will be published through the official RACE Linux GitHub repository and its Releases section.
