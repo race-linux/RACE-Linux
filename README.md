@@ -1,55 +1,115 @@
 # RACE Linux
 
-**A Customized Linux Distribution for Ramachandra College of Engineering**
+### A Customized Linux Distribution for Engineering Education
 
-RACE Linux is a college-oriented Linux distribution project based on Ubuntu LTS. It aims to provide a unified, customizable and open-source computing environment for students, faculty and laboratories across different engineering departments.
+RACE Linux is a proposed Ubuntu-based Linux distribution designed for the students and faculty of Ramachandra College of Engineering.
 
-## Project Vision
+Our goal is to create an educational and development-focused operating system with useful software for programming, cybersecurity, engineering, artificial intelligence, data science, and management.
 
-To create a reliable and user-friendly Linux platform that supports engineering education, programming, cybersecurity, research and practical laboratory activities.
+## Project Objectives
 
-## Objectives
+- Develop a customized Ubuntu-based Linux distribution.
+- Provide an educational computing environment.
+- Include useful open-source software.
+- Organize software according to academic departments.
+- Provide a customized desktop experience.
+- Promote Linux and open-source technologies.
+- Support practical learning and development.
 
-- Provide a common Linux platform for college laboratories.
-- Include useful open-source educational and engineering software.
-- Support multiple engineering departments.
-- Improve accessibility to development and cybersecurity tools.
-- Provide a customizable desktop experience.
-- Support future ISO releases and container-based deployment.
+## Planned Features
 
-## Target Departments
+- Ubuntu LTS base system.
+- Custom RACE Linux branding.
+- Customized desktop environment.
+- Common educational and productivity applications.
+- Department-specific software packages.
+- Development and programming tools.
+- Cybersecurity and digital forensics tools.
+- Engineering design and simulation software.
+- System maintenance and security updates.
 
-- Computer Science and Engineering
-- Cybersecurity
-- Electronics and Communication Engineering
-- Electrical and Electronics Engineering
-- Civil Engineering
-- Mechanical Engineering
-- Management Studies
+## Department Software Categories
 
-## Technology Foundation
+RACE Linux plans to organize department-specific applications into six categories.
 
-- Base distribution: Ubuntu LTS
-- Package management: APT / DPKG
-- Desktop environment: Under evaluation
-- ISO customization: Cubic
-- Container platform: Docker
-- Project hosting: GitHub
+| Department | Package Manifest |
+|---|---|
+| CSE (including Cybersecurity and AI & Data Science) | `cse-packages.txt` |
+| ECE | `ece-packages.txt` |
+| EEE | `eee-packages.txt` |
+| Civil Engineering | `civil-packages.txt` |
+| Mechanical Engineering | `mechanical-packages.txt` |
+| Management | `management-packages.txt` |
 
-## Project Status
+Common applications and essential system packages will be maintained separately.
 
-**Development and planning stage.**
+## Technology Stack
 
-The software packages, desktop configuration, ISO build and deployment process will be tested before the first official release.
+| Component | Planned Technology |
+|---|---|
+| Base OS | Ubuntu LTS |
+| Package Management | APT / DPKG |
+| ISO Customization | Cubic |
+| Bootloader | GRUB2 |
+| Init System | systemd |
+| Desktop Environment | XFCE or KDE Plasma (under evaluation) |
+| Version Control | Git and GitHub |
 
 ## Repository Structure
 
-Project documentation, package lists, build configurations, scripts and deployment resources will be maintained in this repository.
+```text
+RACE-Linux/
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── CHANGELOG.md
+├── docs/
+├── packages/
+├── build/
+├── config/
+├── assets/
+└── .github/
+```
 
-## License
+See [Project Structure](docs/project-structure.md) for more information.
 
-The project license and third-party software notices will be finalized with institutional approval.
+## Development Status
 
----
+<escape>🚧</escape> **RACE Linux is currently under development.**
 
-**Developed as an institutional Linux project for Ramachandra College of Engineering.**
+The repository contains project documentation, proposed package manifests, and build planning materials.
+
+The final desktop environment, Ubuntu base version, package selection, and ISO configuration are yet to be finalized and tested.
+
+No stable release is currently announced.
+
+## Build and Customization
+
+The initial ISO customization workflow is planned using Cubic.
+
+Refer to:
+
+- [Build Guide](build/build-guide.md)
+- [Cubic Configuration](build/cubic-configuration.md)
+- [Installation Guide](docs/installation-guide.md)
+
+## Contribution
+
+Contributions and suggestions are welcome.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+## Security
+
+For security-related concerns, refer to [SECURITY.md](SECURITY.md).
+
+## Licence
+
+See the [LICENSE](LICENSE) file for the project's licensing terms.
+
+## Project Vision
+
+Our vision is to build a customized Linux environment that supports engineering education, practical learning, innovation, and open-source development.
+
+**RACE Linux – Learn. Build. Innovate.**
