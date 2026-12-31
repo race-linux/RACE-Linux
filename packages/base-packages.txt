@@ -1,0 +1,49 @@
+# RACE Linux - Base Packages
+# Purpose: Essential packages for the base operating system.
+# Status: Proposed package list - verify before building the ISO.
+# Package names are intended for Ubuntu APT repositories.
+
+# Core system
+ubuntu-minimal
+ubuntu-standard
+systemd
+sudo
+
+# Boot and hardware
+grub-efi-amd64
+efibootmgr
+linux-generic
+pciutils
+usbutils
+lshw
+
+# Networking
+network-manager
+openssh-client
+curl
+wget
+ca-certificates
+
+# Package management
+apt
+software-properties-common
+gnupg
+
+# Development essentials
+build-essential
+git
+python3
+python3-venv
+python3-pip
+
+# Storage and filesystem utilities
+e2fsprogs
+dosfstools
+ntfs-3g
+parted
+gparted
+
+# System monitoring and troubleshooting
+htop
+iotop
+smartmontools
