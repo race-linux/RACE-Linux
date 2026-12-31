@@ -1,0 +1,48 @@
+# ==================================================
+# RACE Linux - Civil Engineering Packages
+# Department: Civil Engineering
+# Purpose: CAD, Structural Design, Surveying and GIS
+# Status: Proposed additional packages
+# Installation: Ubuntu APT package manager
+# ==================================================
+
+# 1. CAD and 2D Drafting
+librecad
+freecad
+
+# 2. 3D Modelling
+blender
+
+# 3. GIS and Mapping
+qgis
+grass
+
+# 4. Structural and Engineering Analysis
+calculix-ccx
+gmsh
+freefem
+
+# 5. Computational Fluid Dynamics
+openfoam
+
+# 6. Scientific Computing
+octave
+gnuplot
+python3-numpy
+python3-scipy
+python3-matplotlib
+python3-pandas
+
+# 7. Programming and Development
+gcc
+g++
+make
+cmake
+git
+python3
+python3-pip
+python3-venv
+
+# 8. Documentation
+doxygen
+graphviz
