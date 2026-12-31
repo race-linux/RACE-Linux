@@ -1,0 +1,52 @@
+# RACE Linux - Common Packages
+# Purpose: Applications and utilities shared across departments.
+# Status: Proposed package list - verify before building the ISO.
+
+# Office and productivity
+libreoffice
+evince
+gnumeric
+
+# Internet and communication
+firefox
+thunderbird
+
+# Archive management
+file-roller
+unzip
+zip
+p7zip-full
+
+# Media
+vlc
+ffmpeg
+
+# Text editors
+nano
+vim
+gedit
+
+# System utilities
+htop
+neofetch
+tree
+curl
+wget
+rsync
+
+# PDF and document utilities
+poppler-utils
+
+# Development and collaboration
+git
+git-gui
+
+# Network utilities
+net-tools
+traceroute
+dnsutils
+
+# Fonts
+fonts-liberation
+fonts-dejavu-core
+fonts-noto-core
