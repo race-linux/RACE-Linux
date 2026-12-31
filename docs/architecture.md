@@ -1,143 +1,133 @@
-# RACE Linux – System Architecture
+# RACE Linux System Architecture
 
 ## 1. Overview
 
-RACE Linux is a customized Ubuntu-based Linux distribution project intended for educational, engineering, programming and research activities at Ramachandra College of Engineering.
+RACE Linux is a proposed customized Ubuntu-based Linux distribution designed for the students and faculty of Ramachandra College of Engineering.
 
-The system is designed to provide a common computing platform with department-specific software support.
+The project aims to provide an educational, development, engineering, and cybersecurity-focused computing environment.
 
 ## 2. Base Operating System
 
-- Base distribution: Ubuntu LTS
-- Package management: APT and DPKG
-- Kernel: Ubuntu-supported Linux kernel
-- System initialization: systemd
-- Bootloader: GRUB 2
-- Software installation: APT, Flatpak and approved vendor installers
+RACE Linux is planned to use Ubuntu LTS as its base operating system.
 
-The final Ubuntu LTS version and kernel configuration will be confirmed during development.
+The development environment currently uses Ubuntu 22.04 LTS.
 
-## 3. System Architecture Layers
+The final Ubuntu base version will be confirmed before the first stable release.
 
-### Layer 1 – Core Operating System
+## 3. Core System Components
 
-Includes:
+The planned architecture includes:
 
 - Linux kernel
-- System libraries
-- System services
-- Device drivers
-- Network management
-- Filesystem support
-- Security components
+- GNU system utilities
+- systemd for system and service management
+- APT and DPKG for package management
+- GRUB2 bootloader
+- Supported Linux filesystems
+- Network management utilities
 
-### Layer 2 – Desktop Environment
+## 4. Desktop Environment
 
-Desktop environment options under evaluation:
+The desktop environment is still under evaluation.
+
+Current candidates:
 
 - XFCE
 - KDE Plasma
 
-The final desktop environment will be selected after compatibility and performance testing.
+The final selection will consider:
 
-### Layer 3 – Common Applications
+- Performance
+- Memory usage
+- User experience
+- Customization flexibility
+- Accessibility
+- Hardware compatibility
 
-Provides applications shared across departments:
+## 5. Software Architecture
 
-- Office productivity
-- Web browsers
-- PDF and document tools
-- Multimedia applications
-- Programming environments
-- Educational applications
+RACE Linux software will be organized into two main groups.
 
-### Layer 4 – Department Software
+### 5.1 Base and Common Software
 
-Provides specialized applications according to academic requirements.
+Includes essential operating system components, utilities, browsers, office applications, development utilities, and commonly used applications.
 
-Planned software groups include:
+### 5.2 Department Software
 
-- Computer Science and Engineering
-- Cybersecurity
-- Artificial Intelligence and Data Science
-- Electronics and Communication Engineering
-- Electrical and Electronics Engineering
-- Civil Engineering
-- Mechanical Engineering
-- Management Studies
+Software will be organized into the following categories:
 
-### Layer 5 – Customization and Branding
+1. CSE – includes Computer Science, Cybersecurity, and AI & Data Science.
+2. ECE – Electronics and Communication Engineering.
+3. EEE – Electrical and Electronics Engineering.
+4. Civil Engineering.
+5. Mechanical Engineering.
+6. Management.
 
-Includes:
+Each category will have a corresponding package manifest under the `packages/` directory.
 
-- RACE Linux logo
-- Wallpapers
-- Themes and icons
-- Desktop configuration
-- System identity
-- Welcome screen and installer branding
+## 6. Package Management
 
-## 4. Software Management Strategy
+The project will primarily use Ubuntu-compatible APT packages.
 
-RACE Linux will use multiple software distribution methods:
+Other installation methods may include:
 
-1. APT repositories for Ubuntu and Debian packages.
-2. Flatpak for supported desktop applications.
-3. Official vendor installers for software with redistribution restrictions.
-4. Custom package collections for department-specific software.
+- Flatpak
+- Official vendor packages
+- Approved external installation methods
 
-Software licences and redistribution permissions must be checked before inclusion.
+All packages must be reviewed for compatibility, licensing, dependencies, and security.
 
-## 5. Package Architecture
+## 7. ISO Customization
 
-The proposed package groups are:
+Cubic is the selected tool for the initial ISO customization workflow.
 
-| Package group | Purpose |
-|---|---|
-| race-base | Core operating system |
-| race-common | Common applications |
-| race-cse | CSE applications |
-| race-aids | AI and Data Science applications |
-| race-ece | Electronics applications |
-| race-eee | Electrical applications |
-| race-civil | Civil engineering applications |
-| race-mech | Mechanical applications |
-| race-mgmt | Management applications |
+The planned process:
 
-These are planned package groups and are not yet confirmed as implemented packages.
+1. Start with the selected Ubuntu ISO.
+2. Configure the Cubic project.
+3. Customize the filesystem.
+4. Install selected software packages.
+5. Apply RACE Linux branding and configuration.
+6. Generate the customized ISO.
+7. Test the ISO before release.
 
-## 6. Security Architecture
+## 8. Customization Components
 
-The system aims to include:
+The repository separates customization resources into:
 
-- Regular security updates
-- Firewall configuration
-- AppArmor security profiles
-- Secure user permissions
-- Disk encryption support
-- Trusted software sources
-- Security auditing tools
+- `config/desktop/` – desktop configuration.
+- `config/themes/` – theme configuration.
+- `config/branding/` – RACE Linux branding.
+- `config/system/` – system configuration.
+- `assets/logo/` – logo assets.
+- `assets/wallpapers/` – wallpaper assets.
+- `assets/icons/` – icon assets.
 
-Specialized cybersecurity laboratory tools will be separated from the default installation where appropriate.
+## 9. Security Architecture
 
-## 7. Build Architecture
+Security considerations include:
 
-The initial customization approach uses:
+- Trusted software sources.
+- Regular security updates.
+- Appropriate user permissions.
+- Firewall configuration.
+- Secure software installation.
+- Responsible vulnerability handling.
 
-- Ubuntu LTS installation media
-- Cubic for ISO customization
-- Package and configuration integration
-- Desktop and branding customization
-- ISO generation
-- Installation and compatibility testing
+## 10. Future Development
 
-## 8. Current Development Status
+Future development may include:
 
-RACE Linux is currently in the planning and development stage.
+- Automated ISO build scripts.
+- Custom desktop configuration.
+- Additional system utilities.
+- Improved hardware compatibility.
+- Expanded educational software support.
 
-The architecture, software selection, desktop environment and build configuration will be validated before the first official release.
+These features are planned and should not be considered implemented until verified.
 
----
+## 11. Architecture Status
 
-**Project:** RACE Linux  
-**Institution:** Ramachandra College of Engineering
+Status: Proposed architecture.
+
+The architecture will be updated as implementation decisions are finalized and tested.
