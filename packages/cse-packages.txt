@@ -1,0 +1,75 @@
+# ==================================================
+# RACE Linux - CSE Department Packages
+# Department: Computer Science and Engineering
+# Includes: Programming, Cybersecurity, AI and Data Science
+# Status: Proposed additional packages
+# Installation: Ubuntu APT package manager
+# ==================================================
+
+# 1. C and C++ Development
+gcc
+g++
+gdb
+clang
+make
+cmake
+build-essential
+valgrind
+
+# 2. Java Development
+openjdk-21-jdk
+
+# 3. Python Development
+python3-pip
+python3-venv
+python3-dev
+
+# 4. Web Development
+nodejs
+npm
+
+# 5. Version Control
+git
+git-gui
+
+# 6. Database Development
+sqlite3
+postgresql-client
+mariadb-client
+
+# 7. Cybersecurity and Network Analysis
+nmap
+wireshark
+tcpdump
+netcat-openbsd
+whois
+dnsutils
+hydra
+john
+sqlmap
+nikto
+
+# 8. System Analysis and Debugging
+strace
+ltrace
+htop
+
+# 9. AI and Data Science
+python3-numpy
+python3-pandas
+python3-scipy
+python3-matplotlib
+python3-sklearn
+jupyter-notebook
+
+# 10. Statistical and Scientific Computing
+r-base
+r-base-dev
+octave
+gnuplot
+
+# 11. Documentation and Development Utilities
+doxygen
+graphviz
+curl
+wget
