@@ -1,0 +1,45 @@
+# ==================================================
+# RACE Linux - Mechanical Engineering Packages
+# Department: Mechanical Engineering
+# Purpose: CAD, CAM, Simulation and Mechanical Design
+# Status: Proposed additional packages
+# Installation: Ubuntu APT package manager
+# ==================================================
+
+# 1. 3D CAD and Modelling
+freecad
+blender
+openscad
+
+# 2. 2D CAD and Drafting
+librecad
+
+# 3. Finite Element Analysis
+calculix-ccx
+gmsh
+freefem
+
+# 4. Computational Fluid Dynamics
+openfoam
+
+# 5. Engineering and Numerical Computing
+octave
+gnuplot
+python3-numpy
+python3-scipy
+python3-matplotlib
+python3-pandas
+
+# 6. Programming and Development
+gcc
+g++
+make
+cmake
+git
+python3
+python3-pip
+python3-venv
+
+# 7. Documentation and Visualization
+doxygen
+graphviz
