@@ -139,4 +139,4 @@ Our vision is to build a customized Linux environment that supports engineering 
 
 ## Desktop Preview
 
-![RACE Linux 27.01 Desktop](assets/screenshots/race-linux-desktop.jpg)
+![RACE Linux 27.01 Desktop](assets/screenshots/race-linux-desktop.jpeg)
